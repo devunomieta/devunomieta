@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm DevUnomieta
 
-### A passionate developer from Nigeria
+### A Money-Oriented Non-Passionate Problem Solver from Nigeria
 
 </div>
 
